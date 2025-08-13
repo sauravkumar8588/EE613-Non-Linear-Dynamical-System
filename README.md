@@ -18,11 +18,9 @@ EE613 covers:
 
 ## 📁 Repository Structure
 
-- `Assignment1/` : Nonlinear system modeling, stability classifications
-- `Assignment2/` : Lyapunov function construction, stability proofs
-- `Assignment3/` : Inverted pendulum system – Lyapunov-based controller and simulation
+
 - `Reports/` : PDF summaries and technical writeups (see “Lyapunov Stability”[1][2])
-- `Code/` : MATLAB/Python scripts for nonlinear dynamics and control experiments
+- `Presentations/` : MATLAB/Python scripts for nonlinear dynamics and control experiments
 
 
 
